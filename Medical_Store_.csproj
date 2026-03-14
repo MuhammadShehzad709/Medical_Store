@@ -1,0 +1,365 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{5933AC41-0A3B-4C62-B70F-FF7DE57321B7}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>Medical_Store_</RootNamespace>
+    <AssemblyName>Medical_Store_</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Guna.UI2, Version=2.0.4.6, Culture=neutral, PublicKeyToken=8b9d14aa5142e261, processorArchitecture=MSIL">
+      <HintPath>packages\Guna.UI2.WinForms.2.0.4.6\lib\net472\Guna.UI2.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Design" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BL\BL_customer.cs" />
+    <Compile Include="BL\Bl_Expense.cs" />
+    <Compile Include="BL\Bl_ExpenseHead.cs" />
+    <Compile Include="BL\Bl_Order.cs" />
+    <Compile Include="BL\BL_OrderItem.cs" />
+    <Compile Include="BL\Bl_Product.cs" />
+    <Compile Include="BL\Bl_productDetail.cs" />
+    <Compile Include="BL\Bl_returnMedicine.cs" />
+    <Compile Include="BL\Bl_stock.cs" />
+    <Compile Include="BL\BL_Wallet.cs" />
+    <Compile Include="BL\BL_Company.cs" />
+    <Compile Include="BL\BL_Distributer.cs" />
+    <Compile Include="BL\BL_LOG.cs" />
+    <Compile Include="BL\Bl_UserSignUp.cs" />
+    <Compile Include="Customer\frmcustomerDetail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer\frmcustomerDetail.Designer.cs">
+      <DependentUpon>frmcustomerDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Customer\frmcustomerEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Customer\frmcustomerEntry.Designer.cs">
+      <DependentUpon>frmcustomerEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DL\DataAccess.cs" />
+    <Compile Include="frmForgetPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmForgetPassword.Designer.cs">
+      <DependentUpon>frmForgetPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Company_detail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_Company_detail.Designer.cs">
+      <DependentUpon>frm_Company_detail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_Dashboard.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Frm_Dashboard.Designer.cs">
+      <DependentUpon>Frm_Dashboard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Expense.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_Expense.Designer.cs">
+      <DependentUpon>frm_Expense.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_LOG.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_LOG.Designer.cs">
+      <DependentUpon>frm_LOG.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_NewEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_NewEntry.Designer.cs">
+      <DependentUpon>frm_NewEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_DistributerDetail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_DistributerDetail.Designer.cs">
+      <DependentUpon>frm_DistributerDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Login.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_Login.Designer.cs">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_OTP.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frm_OTP.Designer.cs">
+      <DependentUpon>frm_OTP.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_Product_Detail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_Product_Detail.Designer.cs">
+      <DependentUpon>frm_Product_Detail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_productDetail_Entry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_productDetail_Entry.Designer.cs">
+      <DependentUpon>frm_productDetail_Entry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frm_User_control.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="frm_User_control.Designer.cs">
+      <DependentUpon>frm_User_control.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Frm_User_SignUp.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Frm_User_SignUp.Designer.cs">
+      <DependentUpon>Frm_User_SignUp.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Order\frmOrderDetail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Order\frmOrderDetail.Designer.cs">
+      <DependentUpon>frmOrderDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Order\frm_orderDetailEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Order\frm_orderDetailEntry.Designer.cs">
+      <DependentUpon>frm_orderDetailEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OTP_generator.cs" />
+    <Compile Include="Product.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Product.Designer.cs">
+      <DependentUpon>Product.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ProductEntry.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>ProductEntry.tt</DependentUpon>
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ProductEntry.Designer.cs">
+      <DependentUpon>ProductEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ReturnMedicine\frm_ReturnMedicine.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ReturnMedicine\frm_ReturnMedicine.Designer.cs">
+      <DependentUpon>frm_ReturnMedicine.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ReturnMedicine\frm_ReturnMedicineEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ReturnMedicine\frm_ReturnMedicineEntry.Designer.cs">
+      <DependentUpon>frm_ReturnMedicineEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SendEmail.cs" />
+    <Compile Include="stock\frmstockEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="stock\frmstockEntry.Designer.cs">
+      <DependentUpon>frmstockEntry.cs</DependentUpon>
+    </Compile>
+    <Compile Include="stock\frmstock_Detail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="stock\frmstock_Detail.Designer.cs">
+      <DependentUpon>frmstock_Detail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="stock\frm_stockEntryGridView.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="stock\frm_stockEntryGridView.Designer.cs">
+      <DependentUpon>frm_stockEntryGridView.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserCredential.cs" />
+    <Compile Include="wallet\walletDetail.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="wallet\walletDetail.Designer.cs">
+      <DependentUpon>walletDetail.cs</DependentUpon>
+    </Compile>
+    <Compile Include="wallet\walletEntry.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="wallet\walletEntry.Designer.cs">
+      <DependentUpon>walletEntry.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Customer\frmcustomerDetail.resx">
+      <DependentUpon>frmcustomerDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Customer\frmcustomerEntry.resx">
+      <DependentUpon>frmcustomerEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmForgetPassword.resx">
+      <DependentUpon>frmForgetPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Company_detail.resx">
+      <DependentUpon>frm_Company_detail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_Dashboard.resx">
+      <DependentUpon>Frm_Dashboard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Expense.resx">
+      <DependentUpon>frm_Expense.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_LOG.resx">
+      <DependentUpon>frm_LOG.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_NewEntry.resx">
+      <DependentUpon>frm_NewEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_DistributerDetail.resx">
+      <DependentUpon>frm_DistributerDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Login.resx">
+      <DependentUpon>frm_Login.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_OTP.resx">
+      <DependentUpon>frm_OTP.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_Product_Detail.resx">
+      <DependentUpon>frm_Product_Detail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_productDetail_Entry.resx">
+      <DependentUpon>frm_productDetail_Entry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frm_User_control.resx">
+      <DependentUpon>frm_User_control.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Frm_User_SignUp.resx">
+      <DependentUpon>Frm_User_SignUp.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Order\frmOrderDetail.resx">
+      <DependentUpon>frmOrderDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Order\frm_orderDetailEntry.resx">
+      <DependentUpon>frm_orderDetailEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Product.resx">
+      <DependentUpon>Product.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ProductEntry.resx">
+      <DependentUpon>ProductEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReturnMedicine\frm_ReturnMedicine.resx">
+      <DependentUpon>frm_ReturnMedicine.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReturnMedicine\frm_ReturnMedicineEntry.resx">
+      <DependentUpon>frm_ReturnMedicineEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="stock\frmstockEntry.resx">
+      <DependentUpon>frmstockEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="stock\frmstock_Detail.resx">
+      <DependentUpon>frmstock_Detail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="stock\frm_stockEntryGridView.resx">
+      <DependentUpon>frm_stockEntryGridView.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="wallet\walletDetail.resx">
+      <DependentUpon>walletDetail.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="wallet\walletEntry.resx">
+      <DependentUpon>walletEntry.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\670df0ee-6b97-4c0e-a686-ff46e128c004.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\upload.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\- Find &amp; Share on GIPHY %281%291.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\- Find &amp; Share on GIPHY1.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Cat03.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="ProductEntry.tt">
+      <Generator>TextTemplatingFilePreprocessor</Generator>
+      <LastGenOutput>ProductEntry.cs</LastGenOutput>
+    </Content>
+    <None Include="Resources\Edit.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
